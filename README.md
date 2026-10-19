@@ -14,7 +14,7 @@
 
 <br/>
 
-<a href="https://muneeshkumarportfolio.vercel.app">
+<a href="https://muneeshkumar.vercel.app">
 <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-EXPLORE-00F7FF?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/muneeshkumar-m">
